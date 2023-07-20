@@ -11,3 +11,7 @@
 > - `**<Parameter>`: 将参数转化为字典
 
 > - `iter()`: 迭代器。当我们调用iter()函数时，它会返回一个迭代器对象，这个迭代器对象可以通过next()西数来获取可迭代对象中的下一个元素，如果没有更多的元素可以迭代了，它会抛出Stoplteration异常，表示迭代已经结束。
+
+# Tensorboard
+> 
+> --samples_per_plugin=images=100000
