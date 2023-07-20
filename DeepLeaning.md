@@ -1,1 +1,12 @@
-Welcome to the DLandPython wiki!
+# 完整的网络模型训练套路
+> 1. 准备和读取数据
+> TensorDataset, DataLoader（数据加载）
+> 2. 定义网络模型
+> nn.Sequential()（串联多层网络）
+> 3. 定义损失函数
+> MSELoss（均方损失误差）
+> 4. 定义优化算法
+> SGD（小批量随机梯度下降算法）
+> 5. 训练
+> 计算损失 -> 梯度归零 -> 反向传播 -> 优化
+> 6. 保存模型
